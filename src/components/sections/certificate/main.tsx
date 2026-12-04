@@ -10,9 +10,8 @@ type DocumentItem = {
 export const documents: DocumentItem[] = [
   { title: 'Свидетельство о государственной регистрации ПроффХим', imageUrl: '/certificates/svidetelstvo-gosudarstvennoj-registracii-proffhim.jpg' },
   { title: 'Свидетельство о государственной регистрации ПроффХимПлюс', imageUrl: '/certificates/svidetelstvo-gosudarstvennoj-registracii-proffhim-plus.pdf' },
-  { title: 'Сертификат продукции собственного производства ПроффХим часть 1', imageUrl: '/certificates/sertifikat-sobstvennogo-proizvodstva-proffhim-chast-1.pdf' },
-  { title: 'Сертификат продукции собственного производства ПроффХим часть 2', imageUrl: '/certificates/sertifikat-sobstvennogo-proizvodstva-proffhim-chast-2.pdf' },
-  { title: 'Сертификат продукции собственного производства ПроффХим часть 3', imageUrl: '/certificates/sertifikat-sobstvennogo-proizvodstva-proffhim-chast-3.pdf' },
+  { title: 'Сертификат продукции собственного производства и акт экспертизы ООО «ПроффХим» (2026–2027)', imageUrl: '/certificates/sertifikat-sobstvennogo-proizvodstva-i-akt-ekspertizy-proffhim-2026.pdf' },
+  { title: 'Сертификат продукции собственного производства и акт экспертизы ООО «ПроффХим» — «Профф НУК» и «Профф МК» (2026–2027)', imageUrl: '/certificates/sertifikat-sobstvennogo-proizvodstva-i-akt-ekspertizy-proffhim-nuk-mk-2026.pdf' },
   { title: 'Сертификат продукции собственного производства ПроффХимПлюс', imageUrl: '/certificates/sertifikat-sobstvennogo-proizvodstva-proffhim-plus.pdf' },
   {
     title: 'Сертификат соответствия СТБ ISO 9001-2015',
