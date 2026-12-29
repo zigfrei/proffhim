@@ -1,0 +1,596 @@
+{
+  "categories": [
+    {
+      "id": "all",
+      "name": "Все"
+    },
+    {
+      "id": "dairy",
+      "name": "Молочная отрасль"
+    },
+    {
+      "id": "meat",
+      "name": "Мясопереработка"
+    },
+    {
+      "id": "agro",
+      "name": "АПК и птицеводство"
+    },
+    {
+      "id": "food",
+      "name": "Пищепром и напитки"
+    },
+    {
+      "id": "industry",
+      "name": "Промышленность, ритейл и др."
+    }
+  ],
+  "partners": [
+    {
+      "id": 1,
+      "name": "ОАО «Гродненский мясокомбинат»",
+      "categoryId": "meat",
+      "category": "Мясопереработка",
+      "subIndustry": "Мясопереработка",
+      "featured": true,
+      "logo": "1.webp"
+    },
+    {
+      "id": 2,
+      "name": "ОАО «Кобринский маслодельно-сыродельный завод»",
+      "categoryId": "dairy",
+      "category": "Молочная отрасль",
+      "subIndustry": "Молочная отрасль",
+      "featured": false,
+      "logo": "2.png"
+    },
+    {
+      "id": 3,
+      "name": "ОАО «Слуцкий сыродельный комбинат»",
+      "categoryId": "dairy",
+      "category": "Молочная отрасль",
+      "subIndustry": "Молочная отрасль",
+      "featured": false,
+      "logo": "3.png"
+    },
+    {
+      "id": 4,
+      "name": "ОАО «Бабушкина крынка»",
+      "categoryId": "dairy",
+      "category": "Молочная отрасль",
+      "subIndustry": "Молочная отрасль",
+      "featured": true,
+      "logo": "4.png"
+    },
+    {
+      "id": 5,
+      "name": "ОАО «Молочный Мир»",
+      "categoryId": "dairy",
+      "category": "Молочная отрасль",
+      "subIndustry": "Молочная отрасль",
+      "featured": true,
+      "logo": "5.png"
+    },
+    {
+      "id": 6,
+      "name": "ГП «Мозырские молочные продукты»",
+      "categoryId": "dairy",
+      "category": "Молочная отрасль",
+      "subIndustry": "Молочная отрасль",
+      "featured": false,
+      "logo": "6.png"
+    },
+    {
+      "id": 7,
+      "name": "ОАО «Туровский молочный комбинат» (Bonfesto)",
+      "categoryId": "dairy",
+      "category": "Молочная отрасль",
+      "subIndustry": "Молочная отрасль",
+      "featured": true,
+      "logo": "7.svg",
+      "darkBackground": true
+    },
+    {
+      "id": 8,
+      "name": "ОАО «Пинский мясокомбинат»",
+      "categoryId": "meat",
+      "category": "Мясопереработка",
+      "subIndustry": "Мясопереработка",
+      "featured": false,
+      "logo": "8.svg"
+    },
+    {
+      "id": 9,
+      "name": "Волковысское ОАО «Беллакт»",
+      "categoryId": "dairy",
+      "category": "Молочная отрасль",
+      "subIndustry": "Детское питание и молочная отрасль",
+      "featured": true,
+      "logo": "9.svg"
+    },
+    {
+      "id": 10,
+      "name": "СПК «Агрокомбинат Снов»",
+      "categoryId": "agro",
+      "category": "АПК и птицеводство",
+      "subIndustry": "АПК и мясо-молочная переработка",
+      "featured": false,
+      "logo": "10.png"
+    },
+    {
+      "id": 11,
+      "name": "ОАО «Верхнедвинский маслосырзавод» (Ян Сыродел)",
+      "categoryId": "dairy",
+      "category": "Молочная отрасль",
+      "subIndustry": "Молочная отрасль",
+      "featured": false,
+      "logo": "11.png"
+    },
+    {
+      "id": 12,
+      "name": "ОАО «Витебский мясокомбинат»",
+      "categoryId": "meat",
+      "category": "Мясопереработка",
+      "subIndustry": "Мясо- и молокопереработка",
+      "featured": false,
+      "logo": "12.png"
+    },
+    {
+      "id": 13,
+      "name": "ОАО «Ошмянский мясокомбинат»",
+      "categoryId": "meat",
+      "category": "Мясопереработка",
+      "subIndustry": "Мясопереработка",
+      "featured": false,
+      "logo": "13.png"
+    },
+    {
+      "id": 14,
+      "name": "ОАО «Лидский молочно-консервный комбинат»",
+      "categoryId": "dairy",
+      "category": "Молочная отрасль",
+      "subIndustry": "Молочная отрасль",
+      "featured": false,
+      "logo": "14.png"
+    },
+    {
+      "id": 15,
+      "name": "ЗАО «Смолевичи Молоко»",
+      "categoryId": "dairy",
+      "category": "Молочная отрасль",
+      "subIndustry": "Молочная отрасль",
+      "featured": false,
+      "logo": "15.svg"
+    },
+    {
+      "id": 16,
+      "name": "ИООО «Сария»",
+      "categoryId": "industry",
+      "category": "Промышленность, ритейл и др.",
+      "subIndustry": "Переработка биосырья",
+      "featured": false,
+      "logo": "16.png"
+    },
+    {
+      "id": 17,
+      "name": "ОАО «Криница»",
+      "categoryId": "food",
+      "category": "Пищепром и напитки",
+      "subIndustry": "Пивоварение и напитки",
+      "featured": false,
+      "logo": "17.png"
+    },
+    {
+      "id": 18,
+      "name": "ОАО «Гомельагрокомплект»",
+      "categoryId": "industry",
+      "category": "Промышленность, ритейл и др.",
+      "subIndustry": "Сельхозмашиностроение",
+      "featured": false,
+      "logo": "18.png",
+      "compact": true
+    },
+    {
+      "id": 19,
+      "name": "ОАО «Слонимский мясокомбинат»",
+      "categoryId": "meat",
+      "category": "Мясопереработка",
+      "subIndustry": "Мясопереработка",
+      "featured": false,
+      "logo": "19.svg",
+      "darkBackground": true
+    },
+    {
+      "id": 20,
+      "name": "СООО «Квинфуд» (ТМ «Гродфуд»)",
+      "categoryId": "meat",
+      "category": "Мясопереработка",
+      "subIndustry": "Мясные консервы",
+      "featured": false,
+      "logo": "20.svg"
+    },
+    {
+      "id": 21,
+      "name": "ОАО «Солигорская птицефабрика»",
+      "categoryId": "agro",
+      "category": "АПК и птицеводство",
+      "subIndustry": "Птицеводство",
+      "featured": false,
+      "logo": "21.png",
+      "darkBackground": true
+    },
+    {
+      "id": 22,
+      "name": "ОАО «Минский молочный завод №1»",
+      "categoryId": "dairy",
+      "category": "Молочная отрасль",
+      "subIndustry": "Молочная отрасль",
+      "featured": false,
+      "logo": "22.png"
+    },
+    {
+      "id": 23,
+      "name": "ОАО «Рогачевский МКК»",
+      "categoryId": "dairy",
+      "category": "Молочная отрасль",
+      "subIndustry": "Молочные консервы",
+      "featured": false,
+      "logo": "23.svg"
+    },
+    {
+      "id": 24,
+      "name": "ОАО «Брестский мясокомбинат»",
+      "categoryId": "meat",
+      "category": "Мясопереработка",
+      "subIndustry": "Мясопереработка",
+      "featured": true,
+      "logo": "24.webp",
+      "darkBackground": true
+    },
+    {
+      "id": 25,
+      "name": "ОАО «Смолевичи Бройлер»",
+      "categoryId": "agro",
+      "category": "АПК и птицеводство",
+      "subIndustry": "Птицеводство и мясопереработка",
+      "featured": false,
+      "logo": "25.jpg"
+    },
+    {
+      "id": 26,
+      "name": "ОАО «Глубокский мясокомбинат»",
+      "categoryId": "meat",
+      "category": "Мясопереработка",
+      "subIndustry": "Мясопереработка",
+      "featured": false,
+      "logo": "26.png"
+    },
+    {
+      "id": 27,
+      "name": "ООО «Праймилк»",
+      "categoryId": "dairy",
+      "category": "Молочная отрасль",
+      "subIndustry": "Переработка молочной сыворотки",
+      "featured": false,
+      "logo": "27.svg"
+    },
+    {
+      "id": 28,
+      "name": "СПК имени В.И. Кремко",
+      "categoryId": "agro",
+      "category": "АПК и птицеводство",
+      "subIndustry": "АПК и мясопереработка",
+      "featured": false,
+      "logo": "28.png"
+    },
+    {
+      "id": 29,
+      "name": "ОАО «Могилевский мясокомбинат»",
+      "categoryId": "meat",
+      "category": "Мясопереработка",
+      "subIndustry": "Мясопереработка",
+      "featured": false,
+      "logo": "29.png"
+    },
+    {
+      "id": 30,
+      "name": "ОАО «Глубокский молочноконсервный комбинат»",
+      "categoryId": "dairy",
+      "category": "Молочная отрасль",
+      "subIndustry": "Молочные и рыбные консервы",
+      "featured": false,
+      "logo": "30.png",
+      "compact": true
+    },
+    {
+      "id": 31,
+      "name": "ОАО «Крутогорье-Петковичи»",
+      "categoryId": "agro",
+      "category": "АПК и птицеводство",
+      "subIndustry": "АПК",
+      "featured": false,
+      "logo": "31.png"
+    },
+    {
+      "id": 32,
+      "name": "ОАО «Барановичский молочный комбинат»",
+      "categoryId": "dairy",
+      "category": "Молочная отрасль",
+      "subIndustry": "Молочная отрасль",
+      "featured": false,
+      "logo": "32.jpg"
+    },
+    {
+      "id": 33,
+      "name": "ПО «Белоруснефть»",
+      "categoryId": "industry",
+      "category": "Промышленность, ритейл и др.",
+      "subIndustry": "Нефтепродукты и АПК",
+      "featured": false,
+      "logo": "33.svg"
+    },
+    {
+      "id": 34,
+      "name": "ОАО «Беловежский»",
+      "categoryId": "agro",
+      "category": "АПК и птицеводство",
+      "subIndustry": "АПК и мясопереработка",
+      "featured": false,
+      "logo": "34.svg"
+    },
+    {
+      "id": 35,
+      "name": "ОАО «Слуцкий мясокомбинат»",
+      "categoryId": "meat",
+      "category": "Мясопереработка",
+      "subIndustry": "Мясопереработка",
+      "featured": false,
+      "logo": "35.svg",
+      "darkBackground": true
+    },
+    {
+      "id": 36,
+      "name": "ОАО «Агрокомбинат «Скидельский»",
+      "categoryId": "agro",
+      "category": "АПК и птицеводство",
+      "subIndustry": "АПК и птицеводство",
+      "featured": false,
+      "logo": "36.png"
+    },
+    {
+      "id": 37,
+      "name": "ОАО «Витебская бройлерная птицефабрика» (ТМ «Ганна»)",
+      "categoryId": "agro",
+      "category": "АПК и птицеводство",
+      "subIndustry": "Птицеводство",
+      "featured": false,
+      "logo": "37.svg"
+    },
+    {
+      "id": 38,
+      "name": "ОАО «Птицефабрика «Дружба»",
+      "categoryId": "agro",
+      "category": "АПК и птицеводство",
+      "subIndustry": "Птицеводство",
+      "featured": false,
+      "logo": "38.svg",
+      "darkBackground": true
+    },
+    {
+      "id": 39,
+      "name": "ОАО «Милкавита»",
+      "categoryId": "dairy",
+      "category": "Молочная отрасль",
+      "subIndustry": "Молочная отрасль",
+      "featured": false,
+      "logo": "39.svg",
+      "darkBackground": true
+    },
+    {
+      "id": 40,
+      "name": "ОАО «Молочные горки»",
+      "categoryId": "dairy",
+      "category": "Молочная отрасль",
+      "subIndustry": "Молочная отрасль",
+      "featured": false,
+      "logo": "40.png"
+    },
+    {
+      "id": 41,
+      "name": "ОАО «Калинковичский мясокомбинат»",
+      "categoryId": "meat",
+      "category": "Мясопереработка",
+      "subIndustry": "Мясопереработка",
+      "featured": false,
+      "logo": "41.svg"
+    },
+    {
+      "id": 42,
+      "name": "ОАО «Полоцкий молочный комбинат»",
+      "categoryId": "dairy",
+      "category": "Молочная отрасль",
+      "subIndustry": "Молочная отрасль",
+      "featured": false,
+      "logo": "42.gif"
+    },
+    {
+      "id": 43,
+      "name": "ОАО «Шкловский маслодельный завод»",
+      "categoryId": "dairy",
+      "category": "Молочная отрасль",
+      "subIndustry": "Молочная отрасль",
+      "featured": false,
+      "logo": "43.webp",
+      "compact": true
+    },
+    {
+      "id": 44,
+      "name": "ОАО «МПКО» (Минское производственное кожевенное объединение)",
+      "categoryId": "industry",
+      "category": "Промышленность, ритейл и др.",
+      "subIndustry": "Лёгкая промышленность",
+      "featured": false,
+      "logo": "44.png"
+    },
+    {
+      "id": 46,
+      "name": "ОАО «Агрокомбинат «Юбилейный»",
+      "categoryId": "agro",
+      "category": "АПК и птицеводство",
+      "subIndustry": "АПК и мясопереработка",
+      "featured": false,
+      "logo": "46.webp"
+    },
+    {
+      "id": 47,
+      "name": "ЗАО «Дзержинский мясокомбинат»",
+      "categoryId": "meat",
+      "category": "Мясопереработка",
+      "subIndustry": "Мясопереработка",
+      "featured": false,
+      "logo": "47.jpg"
+    },
+    {
+      "id": 48,
+      "name": "ОАО «Гомельский мясокомбинат»",
+      "categoryId": "meat",
+      "category": "Мясопереработка",
+      "subIndustry": "Мясопереработка",
+      "featured": false,
+      "logo": "48.svg",
+      "darkBackground": true
+    },
+    {
+      "id": 49,
+      "name": "ОАО «Столбцовский мясоконсервный комбинат»",
+      "categoryId": "meat",
+      "category": "Мясопереработка",
+      "subIndustry": "Мясопереработка",
+      "featured": false,
+      "logo": "49.png"
+    },
+    {
+      "id": 50,
+      "name": "ОАО «Молоко» г. Витебск",
+      "categoryId": "dairy",
+      "category": "Молочная отрасль",
+      "subIndustry": "Молочная отрасль",
+      "featured": false,
+      "logo": "50.jpg"
+    },
+    {
+      "id": 51,
+      "name": "ОАО «Оршанский мясоконсервный комбинат»",
+      "categoryId": "meat",
+      "category": "Мясопереработка",
+      "subIndustry": "Мясопереработка и молочная отрасль",
+      "featured": false,
+      "logo": "51.png"
+    },
+    {
+      "id": 52,
+      "name": "ОАО «Борисовский мясокомбинат №1»",
+      "categoryId": "meat",
+      "category": "Мясопереработка",
+      "subIndustry": "Мясопереработка",
+      "featured": false,
+      "logo": "52.png"
+    },
+    {
+      "id": 53,
+      "name": "КУП «Витьба»",
+      "categoryId": "food",
+      "category": "Пищепром и напитки",
+      "subIndustry": "Кондитерская промышленность",
+      "featured": false,
+      "logo": "53.png"
+    },
+    {
+      "id": 54,
+      "name": "ОАО «Гродно Азот»",
+      "categoryId": "industry",
+      "category": "Промышленность, ритейл и др.",
+      "subIndustry": "Химическая промышленность",
+      "featured": false,
+      "logo": "54.png"
+    },
+    {
+      "id": 55,
+      "name": "УП «Белжелдорснаб» (Белорусская железная дорога)",
+      "categoryId": "industry",
+      "category": "Промышленность, ритейл и др.",
+      "subIndustry": "Транспорт и логистика",
+      "featured": false,
+      "logo": "55.png",
+      "darkBackground": true
+    },
+    {
+      "id": 56,
+      "name": "ЗАО «Доброном»",
+      "categoryId": "industry",
+      "category": "Промышленность, ритейл и др.",
+      "subIndustry": "Розничная торговля (ритейл)",
+      "featured": false,
+      "logo": "56.svg",
+      "darkBackground": true,
+      "yellowLogo": true
+    },
+    {
+      "id": 57,
+      "name": "ГП «Белорусская АЭС»",
+      "categoryId": "industry",
+      "category": "Промышленность, ритейл и др.",
+      "subIndustry": "Энергетика",
+      "featured": false,
+      "logo": "57.jpg",
+      "compact": true
+    },
+    {
+      "id": 58,
+      "name": "ОАО «Фирма АВС»",
+      "categoryId": "food",
+      "category": "Пищепром и напитки",
+      "subIndustry": "Пищевая промышленность",
+      "featured": false,
+      "logo": "58.png"
+    },
+    {
+      "id": 59,
+      "name": "СООО «Конте Спа» (Conte)",
+      "categoryId": "industry",
+      "category": "Промышленность, ритейл и др.",
+      "subIndustry": "Лёгкая промышленность",
+      "featured": false,
+      "logo": "59.svg"
+    },
+    {
+      "id": 60,
+      "name": "СП ОАО «Спартак»",
+      "categoryId": "food",
+      "category": "Пищепром и напитки",
+      "subIndustry": "Кондитерская промышленность",
+      "featured": true,
+      "logo": "60.png",
+      "compact": true
+    },
+    {
+      "id": 61,
+      "name": "ОАО «Беларуськалий»",
+      "categoryId": "industry",
+      "category": "Промышленность, ритейл и др.",
+      "subIndustry": "Горнодобывающая и химическая промышленность",
+      "featured": true,
+      "logo": "61.png"
+    },
+    {
+      "id": 62,
+      "name": "РУП «Белмедпрепараты»",
+      "categoryId": "industry",
+      "category": "Промышленность, ритейл и др.",
+      "subIndustry": "Фармацевтическая промышленность",
+      "featured": false,
+      "logo": "62.svg",
+      "darkBackground": true
+    }
+  ]
+}

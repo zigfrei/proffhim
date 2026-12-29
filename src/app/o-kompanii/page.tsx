@@ -3,6 +3,7 @@ import History from '@/components/sections/about/history';
 import Values from '@/components/sections/about/values';
 import Team from '@/components/sections/about/team';
 import Capacity from '@/components/sections/about/capacity';
+import PartnerDirectory from '@/components/sections/about/partner-directory';
 
 export const metadata = {
   title: "Производитель моющих и дезинфицирующих средств ПроффХим",
@@ -96,6 +97,7 @@ export default function AboutPage() {
         <Values />
         <Team />
         <Capacity />
+        <PartnerDirectory />
       </main>
     </>
   );
