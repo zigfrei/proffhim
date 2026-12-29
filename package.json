@@ -5,7 +5,8 @@
   "packageManager": "pnpm@10.24.0",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "check:partners": "node scripts/check-partners.mjs",
+    "build": "pnpm check:partners && next build",
     "start": "next start",
     "lint": "eslint"
   },
